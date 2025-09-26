@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🎂 生日快樂 🎂</title>
+  <style>
+    body {
+      font-family: "Noto Sans TC", sans-serif;
+      background: linear-gradient(135deg, #ffdee9, #b5fffc);
+      text-align: center;
+      padding: 50px;
+      color: #333;
+    }
+    h1 {
+      font-size: 3em;
+      color: #ff4d6d;
+      animation: bounce 1.5s infinite;
+    }
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+    p {
+      font-size: 1.2em;
+      margin: 20px 0;
+    }
+    .secret-btn {
+      display: inline-block;
+      padding: 15px 30px;
+      margin-top: 30px;
+      font-size: 1.2em;
+      background: #ff4d6d;
+      color: white;
+      text-decoration: none;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: transform 0.2s, background 0.3s;
+    }
+    .secret-btn:hover {
+      transform: scale(1.1);
+      background: #ff1e4d;
+    }
+  </style>
+</head>
+<body>
+  <h1>🎉 生日快樂！ 🎉</h1>
+  <p>你找到這個隱藏入口，太厲害啦！</p>
+  <p>這裡藏著一個小彩蛋，未來會有更多驚喜等著你 ✨</p>
+  <a href="#" class="secret-btn">👉 點我探索彩蛋 👈</a>
+</body>
+</html>
